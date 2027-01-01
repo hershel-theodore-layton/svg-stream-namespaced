@@ -3,7 +3,7 @@
   "description": "SVG elements for sgml-stream.",
   "license": "MIT",
   "require": {
-    "hhvm": ">=4.153",
+    "hhvm": ">=5",
     "hershel-theodore-layton/sgml-stream": "dev-master || ^2",
     "hershel-theodore-layton/pragma": "<1"
   },
@@ -11,10 +11,5 @@
     "hershel-theodore-layton/portable-hack-ast-linters-server": ">=0.6.1 <1",
     "hershel-theodore-layton/test-chain": "<1",
     "hershel-theodore-layton/expect": "<1"
-  },
-  "config": {
-    "allow-plugins": {
-      "hhvm/hhvm-autoload": true
-    }
   }
 }
